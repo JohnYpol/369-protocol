@@ -57,8 +57,8 @@
 ## 5. 백서 | Whitepaper
 
 **Version 0.7 — 2026년 12월 21일**
-* [한국어 백서 (Korean Whitepaper)](./369_whitepaper_KO_v07.pdf)
-* [English 백서 (English Whitepaper)](./369_whitepaper_EN_v07.pdf)
+* [한글 백서 v0.7 (Korean Whitepaper)](./369_whitepaper_KO_v07.pdf)
+* [영문 백서 v0.7 (English Whitepaper)](./369_whitepaper_EN_v07.pdf)
 
 ---
 
