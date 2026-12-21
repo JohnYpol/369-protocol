@@ -58,7 +58,7 @@
 
 **Version 0.6 — 2026년 12월 21일**
 * [한국어 백서 (Korean Whitepaper)](./369_whitepaper_KO_v06.pdf)
-* [영문 백서 (English Whitepaper)](./369_whitepaper_EN_v06.pdf)
+* [영어 백서 (English Whitepaper)](./369_whitepaper_EN_v06.pdf)
 
 ---
 
