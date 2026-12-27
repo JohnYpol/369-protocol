@@ -4,7 +4,7 @@
 인과적 질서에서 지능적 질서로
 
 **삼성률(三成律) · Samsungnyul**  
-**DOL · NAK · SAB**  
+ 
 창조력 · 확장력 · 혁신력 (Creation · Expansion · Innovation)  
 인간과 인공지능의 공진화 (Human–AI Co-evolution)
 
