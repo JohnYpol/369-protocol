@@ -55,11 +55,10 @@
 ---
 
 ## 5. 백서 | Whitepaper
+## 공식 백서 (v0.8.1)
 
-**Version 0.7 — 2026년 12월 21일**
-* [한글 백서 v0.7 (Korean Whitepaper)](./369_whitepaper_KO_v07.pdf)
-* [영문 백서 v0.7 (English Whitepaper)](./369_whitepaper_EN_v07.pdf)
-
+- [한국어 백서](./369_프로토콜_백서_v0.8.1_개정.pdf)
+- [English Whitepaper](./369_whitepaper_EN_v0.8.1.pdf)
 ---
 
 ## 6. 개발 방향 | Roadmap
